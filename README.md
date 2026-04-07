@@ -34,11 +34,21 @@
 - **Progress Tracking** - Visual progress bar shows completion across all modules
 - **Interactive Elements** - Click through steps, flip cards, and make choices in simulations
 
-## 🚀 How to Run
+## 🚀 Try It Now
 
-Since the app uses React with JSX, you need a simple HTTP server to run it locally:
+### ✅ Live Demo (No Installation Required)
 
-### Option 1: Python (Recommended)
+**🌐 https://arufian.github.io/procurement-academy/**
+
+Just click the link and start learning! No signup, no download, no installation. Your progress is automatically saved in your browser.
+
+---
+
+### 💻 Run Locally (For Developers)
+
+Want to run it on your own machine? Since the app uses React with JSX, you'll need a simple HTTP server:
+
+#### Option 1: Python
 
 ```bash
 cd procurement-academy
@@ -47,14 +57,14 @@ python3 -m http.server 8080
 
 Then open: http://localhost:8080
 
-### Option 2: Node.js
+#### Option 2: Node.js
 
 ```bash
 cd procurement-academy
 npx serve
 ```
 
-### Option 3: VS Code Live Server
+#### Option 3: VS Code Live Server
 
 Install the "Live Server" extension in VS Code, right-click on `index.html`, and select "Open with Live Server"
 
